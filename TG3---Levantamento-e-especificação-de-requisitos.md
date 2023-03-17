@@ -43,20 +43,20 @@ Segurança
 
 Usabilidade
 Fatores Humanos
-O cliente será capaz de ver o que está escrito em destaque na tela do smartphone utilizado por ele. Dessa forma:
-O texto deve ser facilmente visível a uma distância proporcional ao tamanho da tela que o usuário está utilizando.
-Velocidade, facilidade e processamento isento de erros são de importância primordial no processamento de vendas dos pedidos, pois o usuário necessita de um sistema fluido, que não trave ou apresente bugs durante o uso, senão ele perceberá, de forma menos positiva, a má manutenção do sistema.
+* O cliente será capaz de ver o que está escrito em destaque na tela do smartphone utilizado por ele. Dessa forma:
+* O texto deve ser facilmente visível a uma distância proporcional ao tamanho da tela que o usuário está utilizando.
+* Velocidade, facilidade e processamento isento de erros são de importância primordial no processamento de vendas dos pedidos, pois o usuário necessita de um sistema fluido, que não trave ou apresente bugs durante o uso, senão ele perceberá, de forma menos positiva, a má manutenção do sistema.
 
-Os funcionários da lanchonete frequentemente estão trabalhando para confeccionar os pedidos e atender pessoas que estiverem de maneira presencial no local, e não para o monitor de vídeo do computador. Portanto, sinais e alertas devem ser informados por sons sobre novos pedidos e status, em vez de somente por meios visuais
+* Os funcionários da lanchonete frequentemente estão trabalhando para confeccionar os pedidos e atender pessoas que estiverem de maneira presencial no local, e não para o monitor de vídeo do computador. Portanto, sinais e alertas devem ser informados por sons sobre novos pedidos e status, em vez de somente por meios visuais
 
 
 Confiabilidade
-Facilidade de recuperação
-Ao ocorrer uma falha no uso de campos externos (autorização de pagamentos, sistema de contabilidade, etc.) o sistema deve sugerir outros tipos de métodos de pagamento disponíveis e prosseguir, assim continuando o processo de realização do pedido.
+* Facilidade de recuperação
+* Ao ocorrer uma falha no uso de campos externos (autorização de pagamentos, sistema de contabilidade, etc.) o sistema deve sugerir outros tipos de métodos de pagamento disponíveis e prosseguir, assim continuando o processo de realização do pedido.
 
 
 Desempenho
-Durante o processo de efetuação do pedido e a realização do pagamento, é essencial a rapidez no processo de autorização de cada etapa, principalmente no setor bancário em menos de um minuto, em 95% das vezes.
+* Durante o processo de efetuação do pedido e a realização do pagamento, é essencial a rapidez no processo de autorização de cada etapa, principalmente no setor bancário em menos de um minuto, em 95% das vezes.
 
 
 
