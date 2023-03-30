@@ -63,7 +63,8 @@ Desempenho
 3. Crie uma seção para descrever os requisitos funcionais. Esses requisitos podem ser descritos utilizando casos de uso. 
 
 4. Crie seções para descrever os requisitos não funcionais;
-[Requisitos_Funcionais_e_Nao_Funcionais_-_MACK_OFF-LINE_-_TG3 (1).pdf](https://github.com/emilymorimoto/Trab-desenv-de-sistemas-II/files/10996847/Requisitos_Funcionais_e_Nao_Funcionais_-_MACK_OFF-LINE_-_TG3.1.pdf)
+[ATUALIZADO_-_Requisitos_Funcionais_e_Nao_Funcionais_-_MACK_OFF-LINE_-_Pagina1_-_TG3.pdf](https://github.com/emilymorimoto/Trab-desenv-de-sistemas-II/files/11116983/ATUALIZADO_-_Requisitos_Funcionais_e_Nao_Funcionais_-_MACK_OFF-LINE_-_Pagina1_-_TG3.pdf)
+
 
 
 5. Crie uma seção para descrever regras de negócio.
