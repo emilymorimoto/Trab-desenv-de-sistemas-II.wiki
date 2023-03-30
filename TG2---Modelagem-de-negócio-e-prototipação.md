@@ -1,7 +1,8 @@
 Modelo de Domínio:
 
 1. Realize a modelagem de domínio para o projeto;
-https://cdn.discordapp.com/attachments/980532186124013621/1083763645240057866/TG2_-_Modelagem_de_negocio_e_prototipacao.jpg
+
+![TG2_-_Modelagem_de_negocio_e_prototipacao](https://user-images.githubusercontent.com/111714314/228989063-77188837-917a-4ed8-b868-b832a78a98d2.jpg)
 
 
 2. Descreva como a modelagem foi realizada. Por exemplo, quais partes foram definidas usando padrões de análise e quais modificações foram realizadas; quais partes foram descritas tendo como base os casos de uso, etc.;
