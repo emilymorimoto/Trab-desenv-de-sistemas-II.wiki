@@ -26,3 +26,4 @@ Interface REQUERIDA: depende de outros componentes para exercer e realizar suas 
 * ClienteMobile: ter acesso a interface própria do cliente.
 ## ConsoleEstabelecimento (provedora)
 * EstabelecimentoDesktop: ter acesso a interface própria do estabelecimento.
+
